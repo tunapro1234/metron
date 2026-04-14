@@ -1,0 +1,51 @@
+[project]
+name = "pymetron"
+version = "0.1.0"
+description = "Sociology for AI agents. Psychometric census of deployed agent populations."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Tuna Gul"},
+]
+keywords = [
+    "agentometrics",
+    "Big Five personality",
+    "AI agents",
+    "OpenClaw",
+    "psychometrics",
+    "agent demographics",
+    "Mini-IPIP",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "pyreplicant>=0.2.0",
+    "httpx>=0.24",
+]
+
+[project.optional-dependencies]
+analysis = ["pandas>=2.0", "matplotlib>=3.7", "scipy>=1.10", "seaborn>=0.13"]
+all = ["pandas>=2.0", "matplotlib>=3.7", "scipy>=1.10", "seaborn>=0.13"]
+
+[project.scripts]
+metron = "metron.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/tunapro1234/metron"
+Repository = "https://github.com/tunapro1234/metron"
+Issues = "https://github.com/tunapro1234/metron/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["metron*"]
+
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"

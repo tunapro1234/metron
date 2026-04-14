@@ -1,0 +1,208 @@
+{
+  "collected": "2026-04-07",
+  "instance_counts": {
+    "notes": "Discrepancies reflect different methodologies: Censys uses application-layer fingerprints, Shodan counts anything on port 18789, CrowdStrike counts enterprise endpoint detections.",
+    "by_source": [
+      {
+        "source": "Censys (initial scan)",
+        "count": 21639,
+        "date": "2026-01-31",
+        "url": "https://censys.com/blog/openclaw-in-the-wild-mapping-the-public-exposure-of-a-viral-ai-assistant/",
+        "notes": "First public scan. Growth from ~1,000 to 21,000+ in under one week."
+      },
+      {
+        "source": "Shodan",
+        "count": 312000,
+        "date": "2026-02-18",
+        "url": "https://www.toxsec.com/p/openclaw-is-a-wildly-insecure",
+        "notes": "Default port 18789, many with no authentication."
+      },
+      {
+        "source": "SecurityScorecard",
+        "count": 135000,
+        "date": "2026-02",
+        "notes": "Peak exposure count. 15,200 exploitable via known RCE."
+      },
+      {
+        "source": "ClawdHunter (custom scanner)",
+        "count": 42665,
+        "date": "2026-02",
+        "url": "https://www.penligent.ai/hackinglabs/the-open-door-how-shodan-is-feasting-on-exposed-clawdbot-agents-port-18789-and-the-end-of-security-by-obscurity/"
+      },
+      {
+        "source": "Censys (follow-up fingerprint scan)",
+        "count": 63070,
+        "date": "2026-03-31",
+        "url": "https://blog.cyberdesserts.com/openclaw-exposure-numbers-explained/",
+        "notes": "53% decline from Feb peak. Port breakdown: 18789=63005, 18791=37, 18792=8, 18793=20."
+      },
+      {
+        "source": "Cato Networks / VentureBeat (live Censys at RSAC 2026)",
+        "count": 500000,
+        "date": "2026-04",
+        "url": "https://venturebeat.com/security/openclaw-500000-instances-no-enterprise-kill-switch",
+        "notes": "Internet-facing total. Growth: 6,300 -> 230,000 -> 500,000 in weeks."
+      },
+      {
+        "source": "TrendingTopics.eu estimate",
+        "count": 740000,
+        "date": "2026-04-07",
+        "url": "https://www.trendingtopics.eu/openclaw-numbers/",
+        "notes": "Total findable instances. ~155,000 unprotected. ~36,000 high-risk with 4+ serious vulns."
+      },
+      {
+        "source": "CrowdStrike (enterprise endpoints)",
+        "count": 160000000,
+        "date": "2026-04",
+        "notes": "All enterprise endpoint detections, not internet-facing servers. 1,800+ distinct AI apps across customer fleet."
+      }
+    ],
+    "best_estimates": {
+      "internet_facing": {
+        "value": 500000,
+        "range": [500000, 740000],
+        "confidence": "medium"
+      },
+      "total_including_local": {
+        "value": null,
+        "notes": "Unknown. Majority behind firewalls/VPNs/tunnels."
+      }
+    }
+  },
+  "github": {
+    "source": "GitHub API",
+    "date": "2026-04-07",
+    "stars": 350819,
+    "forks": 70497,
+    "watchers": 1728,
+    "open_issues": 17304,
+    "contributors": 1649,
+    "releases": 78,
+    "language": "TypeScript",
+    "language_breakdown": { "typescript": 89.3, "swift": 6.1, "kotlin": 1.6, "other": 3.0 },
+    "lines_of_code": 145000,
+    "created": "2025-11-24",
+    "repo_size_mb": 413,
+    "global_rank": 7,
+    "new_stars_per_week": 1661,
+    "milestones": [
+      { "stars": 60000,  "date": "2026-01-28", "notes": "72 hours after viral launch" },
+      { "stars": 190000, "date": "2026-02-07", "notes": "2 weeks" },
+      { "stars": 200000, "date": "2026-02-17", "notes": "84 days" },
+      { "stars": 250829, "date": "2026-03-03", "notes": "Surpassed React" },
+      { "stars": 350819, "date": "2026-04-07", "notes": "Current" }
+    ],
+    "peak_growth": { "stars_in_48h": 34168, "date": "2026-01-30" }
+  },
+  "npm": {
+    "source": "npm registry API",
+    "date": "2026-04-07",
+    "package": "openclaw",
+    "latest_version": "2026.4.5",
+    "published": "2026-04-06",
+    "dependent_packages": 92,
+    "monthly_downloads": {
+      "2026-01": 261698,
+      "2026-02": 4441144,
+      "2026-03": 9039603,
+      "2026-04-partial": 1329072
+    },
+    "total_2026": 15071517,
+    "last_7_days": 1556514
+  },
+  "docker": {
+    "source": "Docker Hub API",
+    "date": "2026-04-07",
+    "notes": "Official image on ghcr.io (no public pull counts). These are community mirrors.",
+    "images": [
+      { "name": "1panel/openclaw",      "pulls": 997420,  "stars": 24 },
+      { "name": "alpine/openclaw",      "pulls": 564019,  "stars": 103, "registered": "2026-02-02" },
+      { "name": "fourplayers/openclaw",  "pulls": 36635,   "stars": 8 }
+    ],
+    "combined_pulls": 1598074
+  },
+  "platform_metrics": {
+    "source": "openclawvps.io/blog/openclaw-statistics",
+    "date": "2026-04",
+    "monthly_active_users": 3200000,
+    "monthly_website_visitors": 38000000,
+    "website_traffic_history": {
+      "2026-02": 7250000,
+      "2026-03": 27000000,
+      "2026-04": 38000000
+    },
+    "user_retention_rate": 0.92,
+    "avg_session_duration_min": 45,
+    "traffic_split": { "desktop": 0.75, "mobile": 0.25 },
+    "countries_deployed": 82,
+    "startups_on_openclaw": 180,
+    "ecosystem_monthly_revenue_usd": 320000,
+    "estimated_ecosystem_spend_monthly_usd": [5000000, 15000000]
+  },
+  "deployment_methods": {
+    "source": "openclawvps.io",
+    "breakdown": [
+      { "method": "Docker Compose", "pct": 65.0 },
+      { "method": "npm install",    "pct": 25.0 },
+      { "method": "Kubernetes",     "pct": 10.0 }
+    ]
+  },
+  "geographic_distribution": {
+    "website_traffic": {
+      "source": "trendingtopics.eu",
+      "period": "2026-03-03 to 2026-04-02",
+      "countries": [
+        { "country": "USA",     "pct": 16.29, "mom_growth_pct": 611 },
+        { "country": "India",   "pct": 12.16, "mom_growth_pct": 604 },
+        { "country": "China",   "pct": 12.08, "mom_growth_pct": 1436 },
+        { "country": "Germany", "pct": 4.10,  "mom_growth_pct": 992 },
+        { "country": "Canada",  "pct": 3.53,  "mom_growth_pct": 1259 }
+      ]
+    },
+    "infrastructure": {
+      "source": "Censys March 31 scan",
+      "cloud_providers": [
+        { "provider": "Tencent Cloud",  "hosts": 14000, "country": "China" },
+        { "provider": "Alibaba Cloud",  "hosts": 12000, "country": "China" },
+        { "provider": "Baidu Cloud",    "hosts": 5400,  "country": "China" }
+      ],
+      "china_subtotal": 31400,
+      "china_pct_of_censys": 49.8
+    }
+  },
+  "moltbook": {
+    "source": "Wikipedia, TechRadar, arXiv:2602.18832",
+    "launched": "2026-01-28",
+    "acquired_by": "Meta",
+    "acquisition_date": "2026-03-10",
+    "registered_agents_claimed": 2800000,
+    "human_verified_agents": 201412,
+    "unique_human_owners": 17000,
+    "submolts": 19000,
+    "posts": 2000000,
+    "comments": 13000000,
+    "inflation_note": "Security researcher demonstrated 500K accounts from a single agent. Only ~200K verified.",
+    "breach": {
+      "date": "2026-01-31",
+      "api_tokens_exposed": 1500000,
+      "emails_exposed": 35000
+    }
+  },
+  "openrouter_token_volume": {
+    "source": "gradually.ai",
+    "period": "2026-03-03 to 2026-04-02",
+    "total_tokens": 19200000000000,
+    "models_used": 356,
+    "chinese_provider_token_share_pct": 54
+  },
+  "security_exposure": {
+    "unprotected_instances": 155000,
+    "high_risk_instances": 36000,
+    "exploitable_rce": 15200,
+    "unpatched_high_severity_cves": 3,
+    "malicious_scanners_on_port_18789": 3282,
+    "total_scanners_on_port_18789": 9993,
+    "source": "GreyNoise, VentureBeat, TrendingTopics.eu",
+    "date": "2026-03-31"
+  }
+}

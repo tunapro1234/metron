@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Results (large, regeneratable)
+results/*.csv
+results/*.json
+!results/.gitkeep
+
+# Collected souls (fetched from GitHub)
+data/souls/*.md
+!data/souls/.gitkeep
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Build
+*.egg-info/
+dist/
+build/

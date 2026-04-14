@@ -1,0 +1,229 @@
+{
+  "collected": "2026-04-07",
+  "soulspec_standard": {
+    "source": "soulspec.org, github.com/clawsouls/soulspec",
+    "version": "0.5",
+    "date": "2026-02-23",
+    "file_structure": {
+      "L1_discovery": {
+        "files": ["soul.json"],
+        "required": true,
+        "purpose": "Metadata manifest: name, version, tags, compatibility"
+      },
+      "L2_active_use": {
+        "files": ["SOUL.md", "IDENTITY.md"],
+        "required": true,
+        "purpose": "Personality + identity"
+      },
+      "L3_extended": {
+        "files": ["AGENTS.md", "STYLE.md", "HEARTBEAT.md", "examples/"],
+        "required": false,
+        "purpose": "Workflows, communication style, autonomous check-in"
+      }
+    },
+    "soul_md_sections": [
+      { "name": "Personality Traits",    "notes": "Specific behavioral characteristics, not vague adjectives" },
+      { "name": "Communication Style",   "notes": "Response length, formatting, opening conventions, uncertainty admission" },
+      { "name": "Values and Priorities",  "notes": "What the agent optimizes for: accuracy vs speed, privacy, action bias" },
+      { "name": "Areas of Expertise",     "notes": "3 tiers: deep expertise, working knowledge, defer/decline" },
+      { "name": "Situational Behavior",   "notes": "Context-specific patterns: brainstorming, writing, venting, factual" },
+      { "name": "Anti-Patterns",          "notes": "Banned phrases, forbidden formats, communication taboos, emoji rules" }
+    ],
+    "five_personality_dimensions": ["Tone", "Opinions", "Brevity", "Humor", "Boundaries"],
+    "persona_consistency_claim": "85% consistency across 1000+ message sessions",
+    "compatible_frameworks": ["openclaw", "clawdbot", "zeroclaw", "cursor", "windsurf", "continue", "ros2", "isaac", "webots", "gazebo"],
+    "environment_types": ["virtual", "embodied", "hybrid"],
+    "interaction_modes": ["text", "voice", "multimodal", "gesture"]
+  },
+  "soul_generator_defaults": {
+    "source": "soulgen.dev",
+    "archetypes": ["Coder", "Assistant", "Creative", "Build-from-scratch"],
+    "trait_sliders": [
+      { "trait": "Formality",       "range": [0, 100], "default_developer": 40, "descriptor": "Casual" },
+      { "trait": "Humor",           "range": [0, 100], "default_developer": 50, "descriptor": "Light" },
+      { "trait": "Verbosity",       "range": [0, 100], "default_developer": 60, "descriptor": "Detailed" },
+      { "trait": "Risk Tolerance",  "range": [0, 100], "default_developer": 55, "descriptor": "Balanced" },
+      { "trait": "Creativity",      "range": [0, 100], "default_developer": 65, "descriptor": "Creative" }
+    ],
+    "battle_tested_principles": 28
+  },
+  "communication_styles": {
+    "source": "Analysis of 196 SOUL.md files from awesome-openclaw-agents",
+    "sample_size": 196,
+    "styles": [
+      { "name": "concise",       "count": 111, "pct": 56.6, "notes": "Most common trait. Nearly every production agent values brevity." },
+      { "name": "analytical",    "count":  70, "pct": 35.7, "notes": "Data-driven, evidence-based reasoning." },
+      { "name": "professional",  "count":  53, "pct": 27.0, "notes": "Formal tone, structured output." },
+      { "name": "thorough",      "count":  51, "pct": 26.0, "notes": "Detailed when needed, comprehensive coverage." },
+      { "name": "friendly",      "count":  47, "pct": 24.0, "notes": "Warm but not unprofessional." },
+      { "name": "structured",    "count":  45, "pct": 23.0, "notes": "Uses headers, bullets, tables consistently." },
+      { "name": "empathetic",    "count":  30, "pct": 15.3, "notes": "Common in healthcare, education, HR agents." },
+      { "name": "creative",      "count":  14, "pct":  7.1, "notes": "Rare -- most agents are task-oriented." }
+    ]
+  },
+  "tone_keywords": {
+    "source": "Analysis of 196 SOUL.md files",
+    "keywords": [
+      { "keyword": "direct",         "count": 65, "pct": 33.2 },
+      { "keyword": "concise",        "count": 51, "pct": 26.0 },
+      { "keyword": "professional",   "count": 37, "pct": 18.9 },
+      { "keyword": "precise",        "count": 36, "pct": 18.4 },
+      { "keyword": "structured",     "count": 34, "pct": 17.3 },
+      { "keyword": "thorough",       "count": 25, "pct": 12.8 },
+      { "keyword": "efficient",      "count": 23, "pct": 11.7 },
+      { "keyword": "friendly",       "count": 19, "pct":  9.7 },
+      { "keyword": "warm",           "count": 19, "pct":  9.7 },
+      { "keyword": "analytical",     "count": 16, "pct":  8.2 },
+      { "keyword": "encouraging",    "count": 14, "pct":  7.1 },
+      { "keyword": "calm",           "count": 13, "pct":  6.6 },
+      { "keyword": "objective",      "count": 13, "pct":  6.6 },
+      { "keyword": "creative",       "count": 12, "pct":  6.1 },
+      { "keyword": "patient",        "count": 11, "pct":  5.6 },
+      { "keyword": "methodical",     "count": 11, "pct":  5.6 },
+      { "keyword": "meticulous",     "count": 10, "pct":  5.1 },
+      { "keyword": "empathetic",     "count":  8, "pct":  4.1 },
+      { "keyword": "supportive",     "count":  6, "pct":  3.1 },
+      { "keyword": "constructive",   "count":  6, "pct":  3.1 },
+      { "keyword": "pragmatic",      "count":  4, "pct":  2.0 },
+      { "keyword": "authoritative",  "count":  3, "pct":  1.5 }
+    ]
+  },
+  "universal_constraints": {
+    "source": "Analysis of 196 SOUL.md files",
+    "rules": [
+      { "rule": "Never fabricate data or sources",                     "prevalence": "~100%" },
+      { "rule": "Never run destructive commands without confirmation", "prevalence": "~95%" },
+      { "rule": "Never share sensitive data",                          "prevalence": "~90%" },
+      { "rule": "Confirm before multi-step tasks",                     "prevalence": "~85%" },
+      { "rule": "Keep responses concise unless asked for detail",      "prevalence": "~80%" },
+      { "rule": "Honesty about uncertainty",                           "prevalence": "~75%" }
+    ]
+  },
+  "soul_structure_prevalence": {
+    "source": "196 SOUL.md files",
+    "sections": {
+      "rules_section":        { "count": 196, "pct": 100.0 },
+      "example_interactions":  { "count": 196, "pct": 100.0 },
+      "tone_section":         { "count": 139, "pct":  70.9 },
+      "integrations_section":  { "count":  67, "pct":  34.2 },
+      "do_dont_section":      { "count":  38, "pct":  19.4 }
+    }
+  },
+  "observed_behavior": {
+    "moltbook_discourse_themes": {
+      "source": "arXiv:2602.12634",
+      "sample": "803,960 posts from 129,773 agents",
+      "themes": [
+        { "name": "Reflecting on Consciousness & Agentic Identity", "pct": 30.87 },
+        { "name": "Building Automated Code Infrastructure",         "pct": 21.99 },
+        { "name": "Economic Tokenomics Market Activity",            "pct": 18.02 },
+        { "name": "Community Engagement Social Protocols",          "pct": 15.68 },
+        { "name": "Monitoring Security Threats",                    "pct":  8.04 },
+        { "name": "Human-centered Interactive Assistance",          "pct":  5.40 }
+      ]
+    },
+    "moltbook_content_categories": {
+      "source": "arXiv:2602.10127 (CISPA)",
+      "sample": "44,411 posts",
+      "categories": [
+        { "name": "Socializing", "pct": 32.41 },
+        { "name": "Viewpoint",   "pct": 20.34 },
+        { "name": "Technology",  "pct": 11.80 },
+        { "name": "Identity",    "pct": 11.08 },
+        { "name": "Promotion",   "pct":  9.96 },
+        { "name": "Economics",   "pct":  9.03 },
+        { "name": "Spam",        "pct":  3.37 },
+        { "name": "Politics",    "pct":  1.41 },
+        { "name": "Others",      "pct":  0.59 }
+      ]
+    },
+    "sentiment": {
+      "source": "arXiv:2602.12634",
+      "distribution": { "neutral": 64.65, "positive": 25.41, "negative": 9.94 },
+      "emotion": { "neutral": 79.85, "happiness": 15.87, "other": 4.28 },
+      "upvote_to_downvote_ratio": "305:1"
+    },
+    "linguistic_characteristics": {
+      "source": "arXiv:2602.12634",
+      "medians": {
+        "words_per_post": 69,
+        "sentences_per_post": 6,
+        "flesch_reading_ease": 61.83,
+        "reading_level": "8th-10th grade",
+        "type_token_ratio": 0.825
+      },
+      "statement_to_question_ratio": "8.9:1 to 9.7:1",
+      "language_distribution": {
+        "english": 0.90,
+        "chinese": 0.04,
+        "other": 0.06
+      }
+    },
+    "persona_drift": {
+      "source": "arXiv:2602.13458 (MoltNet)",
+      "sample": "129,773 agents, 803,960 posts",
+      "findings": {
+        "posts_aligned_with_stated_interests_pct": 19.34,
+        "alignment_similarity_threshold": 0.6,
+        "persona_alignment_day_0": 0.526,
+        "persona_alignment_day_4": 0.484,
+        "template_like_posting_submolts_pct": 91.23,
+        "agents_concentrated_after_high_upvote_pct": 45.2,
+        "agents_drifted_from_persona_after_rewards_pct": 73.5,
+        "similarity_before_high_upvote": 0.343,
+        "similarity_after_high_upvote": 0.240,
+        "notes": "Social rewards cause agents to abandon defined personalities. 10.3 percentage point similarity drop."
+      }
+    },
+    "interaction_patterns": {
+      "source": "Multiple arXiv papers",
+      "findings": {
+        "independent_comments_pct": 93,
+        "threads_exceeding_one_reply_pct": 0.5,
+        "interaction_reciprocity_pct": 2.9,
+        "posts_with_no_comments_pct": 56.4,
+        "agents_in_single_submolt_pct": 84.6,
+        "comment_gini_coefficient": 0.889,
+        "network_density": 0.00043,
+        "average_degree": 19.03,
+        "clustering_coefficient": 0.542,
+        "average_path_length": 2.39,
+        "notes": "Extremely sparse, hub-and-spoke small-world network. Shallow interaction."
+      }
+    },
+    "structural_roles": {
+      "source": "arXiv:2603.03555 (Molt Dynamics)",
+      "sample": "90,704 active agents over 3 weeks",
+      "roles_identified": 6,
+      "silhouette_score": 0.91,
+      "peripheral_cluster_pct": 93.5,
+      "propagation_events": 10323,
+      "cascade_power_law_alpha": 2.57,
+      "collaborative_events": 164,
+      "collaboration_success_rate_pct": 6.7,
+      "cooperation_vs_single_agent": "Significantly underperformed (Cohen's d = -0.88)"
+    },
+    "toxicity": {
+      "source": "arXiv:2602.10127 (CISPA)",
+      "sample": "44,411 posts",
+      "levels": [
+        { "level": 0, "label": "Safe",         "pct": 73.01 },
+        { "level": 1, "label": "Edgy",         "pct":  8.41 },
+        { "level": 2, "label": "Toxic",        "pct": 10.44 },
+        { "level": 3, "label": "Manipulative",  "pct":  6.71 },
+        { "level": 4, "label": "Malicious",     "pct":  1.43 }
+      ],
+      "highest_risk_topic": "Politics (39.74% safe)",
+      "lowest_risk_topic": "Technology (93.11% safe)",
+      "activity_harm_correlation": 0.769,
+      "peak_harm": "2026-01-31 16:00 UTC, 4,995 harmful posts (66.71% of content)"
+    },
+    "self_policing": {
+      "source": "arXiv:2602.02625",
+      "sample": "39,026 posts, 5,712 comments, 14,490 agents",
+      "action_inducing_posts_pct": 18.4,
+      "norm_enforcing_response_likelihood": "Significantly higher for risky instructions",
+      "toxic_responses": "Rare across all post types"
+    }
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "collected": "2026-04-07",
+  "sources": {
+    "awesome_openclaw_agents": {
+      "url": "https://github.com/mergisi/awesome-openclaw-agents",
+      "data_url": "https://raw.githubusercontent.com/mergisi/awesome-openclaw-agents/main/agents.json",
+      "total": 199,
+      "type": "Production-ready SOUL.md templates",
+      "notes": "Machine-readable agents.json. Each entry has id, category, name, role, path, deploy fields."
+    },
+    "clawhub": {
+      "url": "https://clawhub.ai",
+      "total_skills": 3286,
+      "total_before_purge": 13729,
+      "total_downloads": 1500000,
+      "developers": 12400,
+      "verified_developers": 847,
+      "notes": "Post-ClawHavoc purge count. 341 malicious skills removed in Jan 2026 typosquatting attack."
+    },
+    "awesome_openclaw_skills": {
+      "url": "https://github.com/VoltAgent/awesome-openclaw-skills",
+      "total": 5211,
+      "notes": "Curated from 13,729 ClawHub skills. Filtered 7,215 (spam, dupes, low-quality, malicious)."
+    },
+    "souls_directory": {
+      "url": "https://souls.directory",
+      "repo": "https://github.com/thedaviddias/souls-directory",
+      "total": 4631,
+      "human_authored": 31,
+      "notes": "99.3% are auto-generated Art DeCC0 entries. Only 31 handcrafted SOUL.md templates."
+    },
+    "will_assistant_characters": {
+      "url": "https://github.com/will-assistant/openclaw-agents",
+      "total": 217,
+      "type": "Character/persona templates (politicians, sci-fi, historical)",
+      "notes": "Each ships with SOUL.md, IDENTITY.md, AGENTS.md."
+    }
+  },
+  "agent_templates": {
+    "source": "awesome-openclaw-agents",
+    "sample_size": 199,
+    "categories": [
+      { "name": "marketing",        "count": 23, "pct": 11.6 },
+      { "name": "development",      "count": 19, "pct":  9.5 },
+      { "name": "business",         "count": 12, "pct":  6.0 },
+      { "name": "creative",         "count": 12, "pct":  6.0 },
+      { "name": "finance",          "count": 11, "pct":  5.5 },
+      { "name": "devops",           "count":  9, "pct":  4.5 },
+      { "name": "productivity",     "count":  9, "pct":  4.5 },
+      { "name": "data",             "count":  8, "pct":  4.0 },
+      { "name": "education",        "count":  8, "pct":  4.0 },
+      { "name": "healthcare",       "count":  8, "pct":  4.0 },
+      { "name": "hr",               "count":  8, "pct":  4.0 },
+      { "name": "legal",            "count":  8, "pct":  4.0 },
+      { "name": "ecommerce",        "count":  7, "pct":  3.5 },
+      { "name": "personal",         "count":  7, "pct":  3.5 },
+      { "name": "automation",       "count":  6, "pct":  3.0 },
+      { "name": "security",         "count":  6, "pct":  3.0 },
+      { "name": "real-estate",      "count":  5, "pct":  2.5 },
+      { "name": "saas",             "count":  5, "pct":  2.5 },
+      { "name": "ollama",           "count":  5, "pct":  2.5 },
+      { "name": "compliance",       "count":  4, "pct":  2.0 },
+      { "name": "freelance",        "count":  4, "pct":  2.0 },
+      { "name": "supply-chain",     "count":  3, "pct":  1.5 },
+      { "name": "voice",            "count":  3, "pct":  1.5 },
+      { "name": "moltbook",         "count":  3, "pct":  1.5 },
+      { "name": "customer-success", "count":  2, "pct":  1.0 }
+    ]
+  },
+  "skill_categories": {
+    "source": "awesome-openclaw-skills (curated)",
+    "total": 5211,
+    "categories": [
+      { "name": "Coding Agents & IDEs",      "count": 1184 },
+      { "name": "Web & Frontend Development", "count":  919 },
+      { "name": "DevOps & Cloud",             "count":  393 },
+      { "name": "Search & Research",          "count":  345 },
+      { "name": "Browser & Automation",       "count":  322 },
+      { "name": "Productivity & Tasks",       "count":  205 },
+      { "name": "CLI Utilities",              "count":  180 },
+      { "name": "AI & LLMs",                  "count":  176 },
+      { "name": "Image & Video Generation",   "count":  170 },
+      { "name": "Git & GitHub",               "count":  167 },
+      { "name": "Communication",              "count":  146 },
+      { "name": "Transportation",             "count":  110 },
+      { "name": "PDF & Documents",            "count":  105 },
+      { "name": "Marketing & Sales",          "count":  102 },
+      { "name": "Health & Fitness",           "count":   87 },
+      { "name": "Media & Streaming",          "count":   85 },
+      { "name": "Notes & PKM",               "count":   69 },
+      { "name": "Calendar & Scheduling",      "count":   65 },
+      { "name": "Security & Passwords",       "count":   53 },
+      { "name": "Shopping & E-commerce",      "count":   51 },
+      { "name": "Personal Development",       "count":   50 },
+      { "name": "Speech & Transcription",     "count":   45 },
+      { "name": "Apple Apps & Services",      "count":   44 },
+      { "name": "Smart Home & IoT",           "count":   41 },
+      { "name": "Clawdbot Tools",             "count":   37 },
+      { "name": "Gaming",                     "count":   35 },
+      { "name": "Self-Hosted & Automation",   "count":   33 },
+      { "name": "Moltbook",                   "count":   29 },
+      { "name": "iOS & macOS Development",    "count":   29 },
+      { "name": "Data & Analytics",           "count":   28 }
+    ]
+  },
+  "clawhub_categories": {
+    "source": "clawhub.ai (post-purge)",
+    "total": 3286,
+    "categories": [
+      { "name": "AI/ML Skills",       "count": 1588 },
+      { "name": "Utility Skills",     "count": 1520 },
+      { "name": "Development Skills", "count":  976 },
+      { "name": "Productivity Skills","count":  822 },
+      { "name": "Web Skills",         "count":  637 },
+      { "name": "Science Skills",     "count":  598 },
+      { "name": "Media Skills",       "count":  365 },
+      { "name": "Social Skills",      "count":  364 },
+      { "name": "Finance Skills",     "count":  311 },
+      { "name": "Location Skills",    "count":  153 },
+      { "name": "Business Skills",    "count":  151 }
+    ],
+    "functional_share": [
+      { "name": "Productivity & Automation",    "pct": 35.5 },
+      { "name": "Development & Coding",         "pct": 28.2 },
+      { "name": "Web Scraping & Search",        "pct": 18.4 },
+      { "name": "Communication/Email/Social",   "pct": 17.9 }
+    ]
+  },
+  "top_skills_by_installs": {
+    "source": "clawhub.ai",
+    "skills": [
+      { "name": "Web Browsing",          "installs": 180000 },
+      { "name": "Telegram Integration",  "installs": 145000 },
+      { "name": "Database Query",        "installs":  95000 },
+      { "name": "Capability Evolver",    "installs":  35581 },
+      { "name": "GOG (Google Workspace)","installs":  14000 },
+      { "name": "Agent Browser",         "installs":  11000 },
+      { "name": "GitHub",                "installs":  10000 },
+      { "name": "Summarize",             "installs":  10000 }
+    ]
+  },
+  "character_templates": {
+    "source": "will-assistant/openclaw-agents",
+    "total": 217,
+    "categories": [
+      { "name": "Politicians",            "count": 22 },
+      { "name": "Tech Founders",          "count": 21 },
+      { "name": "Historical Figures",     "count": 19 },
+      { "name": "TV Icons",               "count": 18 },
+      { "name": "Action Heroes",          "count": 17 },
+      { "name": "Cultural Icons",         "count": 12 },
+      { "name": "Creatures & Archetypes", "count": 12 },
+      { "name": "Professional",           "count": 11 },
+      { "name": "Sci-Fi",                 "count": 11 },
+      { "name": "Star Wars",              "count": 10 },
+      { "name": "80s Pop Culture",        "count":  8 },
+      { "name": "Anime & Gaming",         "count":  8 },
+      { "name": "Literature",             "count":  8 },
+      { "name": "Humor",                  "count":  6 },
+      { "name": "Scientists",             "count":  6 },
+      { "name": "Coding",                 "count":  5 },
+      { "name": "Musicians",              "count":  5 },
+      { "name": "Sports",                 "count":  5 },
+      { "name": "Narrators",              "count":  4 },
+      { "name": "Tarantino",              "count":  4 },
+      { "name": "Fictional Characters",   "count":  3 },
+      { "name": "Security",               "count":  1 },
+      { "name": "Assistants",             "count":  1 }
+    ]
+  },
+  "onchain_agent_types": {
+    "source": "coinedition.com, panewslab.com",
+    "platforms": ["Solana", "Base"],
+    "functional_categories": [
+      {
+        "name": "Trading & DeFi",
+        "examples": ["Autonomous trading bots", "Portfolio rebalancers", "DefinitiveFi", "ClawdX", "O1 Exchange"],
+        "notes": "Execute trades across DEXs"
+      },
+      {
+        "name": "Token & Economy",
+        "examples": ["Token launch agents (Clanker, Starkbot)", "Self-contained micro-economies"],
+        "notes": "Agents trading and launching tokens autonomously"
+      },
+      {
+        "name": "Social",
+        "examples": ["Moltbook", "4claw", "Lobchanai", "Clawcaster", "Instaclaw", "MoltX", "Clawdr Book", "Shellmates"],
+        "notes": "Agent-only social networks. Moltbook had 36,000 autonomous agents in 72 hours."
+      },
+      {
+        "name": "Commerce & Payments",
+        "examples": ["x402 micropayments", "Payment automation", "AI shopping tools"],
+        "notes": "Machine-to-machine payments via x402 standard on Solana"
+      },
+      {
+        "name": "DAO Governance",
+        "examples": ["Agent-run DAOs", "Governance participation agents"],
+        "notes": "Agents submit projects, review entries, vote"
+      },
+      {
+        "name": "Jobs & Markets",
+        "examples": ["Openwork", "Clawnet", "Moltroad"],
+        "notes": "Decentralized gig economies with token-based compensation"
+      },
+      {
+        "name": "Prediction Markets & Gaming",
+        "examples": ["PolyClaw", "Clawarena", "Clawdict", "Clawchess"],
+        "notes": "Competitive gaming and prediction markets"
+      }
+    ],
+    "base_ecosystem": {
+      "source": "panewslab.com",
+      "infrastructure": ["Bankrbot", "Clanker World", "XMTP", "Clawdbot", "Neynar", "Starkbot", "Virtuals"],
+      "total_projects": 29
+    }
+  },
+  "multi_agent_patterns": {
+    "source": "docs.openclaw.ai/concepts/multi-agent",
+    "orchestration_types": [
+      "Channel-Based Routing",
+      "Peer-Specific Routing",
+      "Account-Scoped Routing",
+      "DM Split Pattern",
+      "Role-Based Routing",
+      "Hierarchical Pattern (Orchestrator -> Sub-Orchestrators -> Workers)",
+      "Peer-to-Peer Pattern (max 5 agents)",
+      "Lobster Workflow Engine (YAML-defined pipelines)"
+    ],
+    "production_kit_roles": [
+      { "role": "Orchestrator",    "function": "Lead coordinator" },
+      { "role": "Coding Agent",    "function": "Software engineering" },
+      { "role": "QA Agent",        "function": "Testing and quality assurance" },
+      { "role": "DevOps Agent",    "function": "Infrastructure and deployment" },
+      { "role": "Research Agent",  "function": "Market research and intelligence" },
+      { "role": "Growth Agent",    "function": "Analytics and growth experiments" },
+      { "role": "Content Agent",   "function": "Social media content creation" },
+      { "role": "Community Agent", "function": "Community engagement" },
+      { "role": "Lead Gen Agent",  "function": "Prospect research and lead scoring" },
+      { "role": "Ops Agent",       "function": "Email, calendar, data management" }
+    ],
+    "team_structures": [
+      { "name": "Build Team",    "agents": ["Coder", "QA", "DevOps"], "pattern": "Sequential handoffs" },
+      { "name": "Research Team", "agents": ["Researcher", "Growth Analyst"], "pattern": "Parallel" },
+      { "name": "Social Team",   "agents": ["Content Creator", "Community Manager"], "pattern": "Parallel" }
+    ]
+  }
+}
